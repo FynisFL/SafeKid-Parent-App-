@@ -1,7 +1,7 @@
 <p align="center">
   <img
-    src="src/assets/digibabi/logo-digibabi.webp"
-    alt="SafeKid Logo"
+    src="assets/brand/app-icon-192.png"
+    alt="ParentApp Logo"
     height="110"
   />
 </p>
