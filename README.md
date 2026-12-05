@@ -21,6 +21,7 @@
   <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />  
+  <img src="https://img.shields.io/badge/Deployment-GitHub%20Pages-222222?logo=github" />
 </p>
 
 # SafeKid Parent App
