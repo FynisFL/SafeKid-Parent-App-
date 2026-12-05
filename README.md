@@ -1,10 +1,5 @@
 <p align="center">
   <img
-    src="src/assets/safekid/logo.webp"
-    alt="SafeKid Logo"
-    height="110"
-  />
-  <img
     src="src/assets/digibabi/logo-digibabi.webp"
     alt="SafeKid Logo"
     height="110"
