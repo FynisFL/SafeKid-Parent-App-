@@ -1,3 +1,33 @@
+<p align="center">
+  <img
+    src="src/assets/safekid/logo.webp"
+    alt="SafeKid Logo"
+    height="110"
+  />
+  <img
+    src="src/assets/digibabi/logo-digibabi.webp"
+    alt="SafeKid Logo"
+    height="110"
+  />
+</p>
+
+<h1 align="center">SafeKid - Parent App</h1>
+
+<h3 align="center">The Space Between Them</h3>
+
+<p align="center">
+  A child-focused smartwatch concept by DigiBabi.
+  <br />
+  Protect to Grow. Grow to protect.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white" alt="HTML" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />  
+</p>
+
 # SafeKid Parent App
 
 [English documentation](docs/README.en.md) · [Mở bản web](https://fynisfl.github.io/SafeKid-Parent-App-/) · [APK kiểm thử Android](https://github.com/FynisFL/SafeKid-Parent-App-/actions/workflows/native-package.yml)
